@@ -91,6 +91,6 @@ What is the financial health of this company?
 ---
 
 ## Author
-<Mrunmai Ravindra Tippat>  
+Mrunmai Ravindra Tippat 
 B.Tech Computer Science Engineering
 Walchand Institute of Technology, Solapur
